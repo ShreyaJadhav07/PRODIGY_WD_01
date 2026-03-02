@@ -1,0 +1,108 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f0f0;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0; width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 60px;
+  background: transparent;
+  transition: all 0.4s ease;
+  z-index: 999;
+}
+
+nav.scrolled {
+  background: #1a1a2e;
+  padding: 14px 60px;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.logo span { color: #e94560; }
+
+ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+ul a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+ul a:hover {
+  background: #e94560;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+ul a.active {
+  background: rgba(233,69,96,0.2);
+  color: #e94560;
+}
+
+/* SECTIONS */
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+#home   { background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); }
+#about  { background: linear-gradient(135deg, #0f3460, #533483); }
+#work   { background: linear-gradient(135deg, #533483, #e94560); }
+#contact{ background: linear-gradient(135deg, #e94560, #1a1a2e); }
+
+section h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+section p {
+  color: rgba(255,255,255,0.6);
+  font-size: 1.1rem;
+  max-width: 500px;
+  line-height: 1.8;
+}
+
+.dot {
+  width: 8px; height: 8px;
+  background: #e94560;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 4px;
+  animation: bounce 1.2s infinite alternate;
+}
+
+.dot:nth-child(2) { animation-delay: 0.2s; }
+.dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-10px); }
+}
